@@ -100,3 +100,14 @@ This project is licensed under the [MIT License](LICENSE).
 ---
 
 _This project reflects the mindset of a student solving real academic challenges with professional-grade code and design._
+
+---
+
+## 👤 Author
+
+**Bahaa Mohammed** — Full-Stack Product Engineer · AI-Augmented Developer, Dubai UAE
+
+- Portfolio: [ibahaaaldin.github.io](https://ibahaaaldin.github.io)
+- GitHub: [@IBahaaaldin](https://github.com/IBahaaaldin)
+- LinkedIn: [ibahaaaldin](https://www.linkedin.com/in/ibahaaaldin)
+- Instagram: [@ibahaaaldincoding](https://www.instagram.com/ibahaaaldincoding)
