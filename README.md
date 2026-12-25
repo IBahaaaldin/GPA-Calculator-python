@@ -64,7 +64,7 @@ gpa-calculator-python/
 │
 ├── assets/                             # Visuals used in documentation
 │   ├── python_project_banner.png       # Header image for README
-│   └── gui_preview.png                 # GUI screenshot for README
+│   └── GUI_preview.png                 # GUI screenshot for README
 │
 ├── LICENSE                             # MIT license
 └── README.md                           # Main documentation
@@ -83,6 +83,10 @@ python3 src/gpa_calculator.py
 ```bash
 python3 src/gpa_calculator_gui.py
 ```
+
+Run these from the project folder. You need Python 3 with Tkinter, which some Linux systems package separately as `python3-tk`.
+
+To try the sample data in the CLI, copy it to the project folder first: `cp data/courses.csv .` In the GUI, load `data/courses.csv` with the file picker.
 
 ---
 
